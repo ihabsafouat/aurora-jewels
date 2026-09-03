@@ -1,0 +1,4 @@
+import type { MetadataRoute } from "next";
+import { auroraGuides, collections, siteUrl } from "@/lib/aurora";
+export const dynamic = "force-static";
+export default function sitemap():MetadataRoute.Sitemap{const now=new Date();return [{url:siteUrl,lastModified:now,changeFrequency:"weekly",priority:1},{url:`${siteUrl}/guides`,lastModified:now,changeFrequency:"weekly",priority:.9},{url:`${siteUrl}/about`,lastModified:now,changeFrequency:"monthly",priority:.5},{url:`${siteUrl}/editorial-policy`,lastModified:now,changeFrequency:"monthly",priority:.4},...collections.map((collection)=>({url:`${siteUrl}/collection/${collection.slug}`,lastModified:now,changeFrequency:"weekly" as const,priority:.8})),...auroraGuides.map((guide)=>({url:`${siteUrl}/guide/${guide.slug}`,lastModified:now,changeFrequency:"monthly" as const,priority:.85}))];}
