@@ -1,0 +1,6 @@
+Built-in image generation tool used. Product reference photographs inspected before generation.
+Product prompt: Premium Aurora studio catalogue photograph of the EXACT reference jewellery. Preserve every product shape, motif, material colour, number of pieces and pendants. Remove boxes, cards and clutter. Arrange fully visible on warm ivory limestone, subtle emerald silk in one corner. Sharp realistic metal textures and fine details, diffused daylight, square composition. No text, no added jewellery.
+Hand chain: retain natural adult woman's hand with emerald sleeve against ivory.
+Watch: use original video as visual reference; oval ivory dial, gold crystal case, pearl/crystal bracelet; remove retail box and screenshot margins.
+Category prompt: Aurora category artwork, square. Minimal elegant fine ivory line illustration centered with generous space on flat matte warm champagne gold #c6aa7c; delicate monoline strokes, clean forms, tiny ivory four-point sparkle bottom right; no text, no photograph, no gradients, no border. Subjects: drop earrings, gemstone ring, teardrop necklace, stacked bracelets, analog watch, matching necklace/earrings/bracelet ensemble.
+Existing generated bloom, ring and bangle photographs retained for products 04, 07 and 13.

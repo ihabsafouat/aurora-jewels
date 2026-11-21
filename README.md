@@ -1,30 +1,36 @@
-# Aurora Jewelry & Nails — Netlify edition
+# Aurora V2
 
-This package contains the Aurora editorial jewelry and nails website prepared for Netlify as a static Next.js site.
+Moroccan jewellery storefront built with Next.js, React and TypeScript. Prices use MAD. Includes English, French and Arabic, product galleries, category collections, automatic basket benefits, and a protected owner dashboard.
 
-## Fastest deployment
+## Local development
 
-Extract the separate `aurora-netlify-deploy.zip`, then drag its contents into **Netlify → Add new site → Deploy manually**.
+Run `npm ci`, then `npm run dev`. Open http://localhost:5173.
 
-## Deploy this source with Git
+## Netlify CI/CD
 
-1. Upload this project to a new GitHub repository.
-2. In Netlify choose **Add new site → Import an existing project**.
-3. Select the repository.
-4. Use build command `npm run build` and publish directory `out`.
-5. Add `NEXT_PUBLIC_SITE_URL` as `https://aurora-jewels.netlify.app`.
-6. Redeploy so canonical links, structured data and the sitemap use that URL.
+The repository's `netlify.toml` runs `npm run build` and publishes `.next`, using Netlify's Next.js runtime. A push to the connected production branch triggers the existing Netlify integration.
 
-The included `netlify.toml` supplies the build and publish settings automatically.
+Configure these **private environment variables** in Netlify with Functions/runtime scope, then redeploy:
 
-## Newsletter
+- `AURORA_ADMIN_ID`
+- `AURORA_ADMIN_PASSWORD_HASH` — `salt:hash`, PBKDF2-SHA256, 100000 iterations, 32 bytes
+- `AURORA_SESSION_SECRET` — a long random signing secret
 
-All newsletter calls to action—including the dismissible popup—lead to `https://aurora-1.eo.page/mhq1c`. Email addresses are collected by EmailOctopus and are not stored in this project.
+Use the values from the existing local `.dev.vars` through Netlify's private environment settings. Never commit `.dev.vars`, `.env.local` or `.aurora-admin-access.txt`. Local Next.js reads `.env.local`.
 
-## Analytics and private dashboard
+Owner URL: `/ihabowner`; login: `/ihabowner/login`. Passwords are verified on the server. Sessions use signed, expiring HttpOnly cookies. If server secrets are absent, login is disabled.
 
-The original dashboard relied on ChatGPT Sites authentication and Cloudflare D1, so it is excluded from this static Netlify edition. Enable Netlify Analytics or connect another analytics service after deployment. EmailOctopus remains the place to view newsletter subscribers.
+## Store behaviour
 
-## Local use
+- Free delivery from 500 MAD.
+- Automatic AURORA10 discount of 10% when the basket exceeds 1000 MAD.
+- Product discounts, gallery images, reviews and order controls in the owner dashboard.
+- Checkout collects first name, second name, phone and address; payment is cash on delivery.
 
-Run `npm install`, then `npm run dev`. Use `npm run build` for a production check.
+## Current storage limits
+
+Product edits, reviews, carts and demo orders are stored in each browser's local storage. They are not a shared production database. Order tracking currently reads that browser's orders. The contact form prepares an email in the visitor's email application. Account creation and newsletter signup are demo flows. Connect shared storage and messaging services before accepting real orders.
+
+## Validation
+
+`npm run build` compiles and checks TypeScript using native Next.js for the Netlify deployment.

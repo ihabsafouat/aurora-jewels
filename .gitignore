@@ -1,42 +1,67 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
-/node_modules
+# Dependencies
+/node_modules/
 /.pnp
 .pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
+# Keep authored Yarn tooling if the project adopts Yarn.
+/.yarn/*
+!/.yarn/patches/
+!/.yarn/plugins/
+!/.yarn/releases/
+!/.yarn/versions/
 
-# testing
-/coverage
-
-# next.js
+# Generated builds and framework state
+/dist/
 /.next/
+/.vinext/
 /out/
+next-env.d.ts
+*.tsbuildinfo
 
-# misc
-.DS_Store
-*.pem
+# Test output
+/coverage/
 
-# debug
+# Package-manager logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# Local environment and keys
 .env*
+.dev.vars*
+*.pem
 
-# vercel
-.vercel
-
-# typescript
-next-env.d.ts
-/dist/
+# Checkout-local tool state
 /.wrangler/
 /.sites-runtime/
+
+# Workspace scaffolding and publication archives
+/.agents/
+/.codex/
 /outputs/
 /work/
+
+# OS metadata
+.DS_Store
+
+.aurora-admin-access.txt
+
+/.netlify/
+/.openai/
+/public/images/generation-review-sheet.png
+/public/images/catalogue-generation-manifest.json
+
+# Unused local preview hosting scaffolding
+/scripts/
+/worker/
+/db/
+/drizzle/
+/examples/
+/vite.config.ts
+/cloudflare-env.d.ts
+/drizzle.config.ts
+/app/chatgpt-auth.ts
+/components/connector-error.tsx
+/lib/connector*
+
+/.next-netlify/
