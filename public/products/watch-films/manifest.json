@@ -1,0 +1,65 @@
+[
+  {
+    "source": "public/products/product-02-preview.mp4",
+    "url": "/products/watch-films/film-1.mp4",
+    "poster": "/products/watch-films/film-1.webp",
+    "bytes": 631436,
+    "posterBytes": 20300
+  },
+  {
+    "source": "public/products/watch-video-02.mp4",
+    "url": "/products/watch-films/film-2.mp4",
+    "poster": "/products/watch-films/film-2.webp",
+    "bytes": 440495,
+    "posterBytes": 15420
+  },
+  {
+    "source": "public/products/watch-video-03.mp4",
+    "url": "/products/watch-films/film-3.mp4",
+    "poster": "/products/watch-films/film-3.webp",
+    "bytes": 1362585,
+    "posterBytes": 14270
+  },
+  {
+    "source": "public/products/watch-video-04.mp4",
+    "url": "/products/watch-films/film-4.mp4",
+    "poster": "/products/watch-films/film-4.webp",
+    "bytes": 845102,
+    "posterBytes": 14280
+  },
+  {
+    "source": "public/products/watch-video-05.mp4",
+    "url": "/products/watch-films/film-5.mp4",
+    "poster": "/products/watch-films/film-5.webp",
+    "bytes": 1836273,
+    "posterBytes": 13230
+  },
+  {
+    "source": "public/products/watch-video-06.mp4",
+    "url": "/products/watch-films/film-6.mp4",
+    "poster": "/products/watch-films/film-6.webp",
+    "bytes": 919332,
+    "posterBytes": 9478
+  },
+  {
+    "source": "public/products/watch-video-07.mp4",
+    "url": "/products/watch-films/film-7.mp4",
+    "poster": "/products/watch-films/film-7.webp",
+    "bytes": 1240254,
+    "posterBytes": 17364
+  },
+  {
+    "source": "public/products/watch-video-08.mp4",
+    "url": "/products/watch-films/film-8.mp4",
+    "poster": "/products/watch-films/film-8.webp",
+    "bytes": 1423535,
+    "posterBytes": 14832
+  },
+  {
+    "source": "public/products/watch-video-09.mp4",
+    "url": "/products/watch-films/film-9.mp4",
+    "poster": "/products/watch-films/film-9.webp",
+    "bytes": 1254831,
+    "posterBytes": 16060
+  }
+]

@@ -1,0 +1,2 @@
+export function filmOffset(index:number,active:number,total:number){return ((index-active+Math.floor(total/2)+total)%total)-Math.floor(total/2);}
+export function filmPose(offset:number,rtl=false){const distance=Math.abs(offset),direction=rtl?-1:1;return {xPercent:offset*73*direction,z:-distance*165,rotationY:offset===0?0:-Math.sign(offset)*34*direction,scale:Math.max(.65,1-distance*.1),opacity:distance>2?0:distance===2?.32:distance===1?.75:1};}

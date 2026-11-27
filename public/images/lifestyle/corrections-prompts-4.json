@@ -1,0 +1,38 @@
+[
+  {
+    "key": "swan-gold-pink",
+    "shot": "closeup",
+    "prompt": "Edit FIRST image, preserving the SAME ADULT model, outfit, pose, lighting and framing. SECOND is the actual swan pendant design reference. Shrink only the swan pendant and its bail to about 45% of their current width and height so this looks like a small delicate everyday pendant, not a large statement necklace. Preserve exact gold-tone swan shape, curved clear-stone neck and pink marquise feather stones. Keep chain naturally draped and resize the connection/bail consistently; pendant must rest on the garment/skin naturally with soft real contact shadows. Reconstruct clothing/skin around the removed larger pendant invisibly. Keep the close-up composition but pendant smaller than a fingernail, delicately centered near the collarbone; no enlarged ornament. No changes to identity or body. No extra jewellery, no text, no watermark.",
+    "output": "swan-gold-pink-closeup-v2"
+  },
+  {
+    "key": "swan-gold-pink",
+    "shot": "mirror",
+    "prompt": "Edit FIRST image, preserving the SAME ADULT model, outfit, pose, lighting and framing. SECOND is the actual swan pendant design reference. Shrink only the swan pendant and its bail to about 45% of their current width and height so this looks like a small delicate everyday pendant, not a large statement necklace. Preserve exact gold-tone swan shape, curved clear-stone neck and pink marquise feather stones. Keep chain naturally draped and resize the connection/bail consistently; pendant must rest on the garment/skin naturally with soft real contact shadows. Reconstruct clothing/skin around the removed larger pendant invisibly. In this waist-up mirror selfie the pendant should be a subtle tiny colored accent, considerably narrower than a visible fingertip, while still recognizable when zoomed. No changes to identity or body. No extra jewellery, no text, no watermark.",
+    "output": "swan-gold-pink-mirror-v2"
+  },
+  {
+    "key": "au-007",
+    "shot": "closeup",
+    "prompt": "Create one photorealistic Aurora photograph of the TWO-PIECE matching ring and bracelet set in the references. FIRST shows BOTH pieces; SECOND details the ring; THIRD details the bracelet. Preserve the gold interlocking-link motif, smooth links alternating with small clear pavé sections, and rigid oval bracelet. There is NO amber center stone. Both pieces must be present. Close-up of an ORIGINAL ADULT woman's anatomically natural hand and wrist resting on ivory fabric. The ring must be FULLY THREADED ONTO the middle finger: finger runs through the ring's central opening, ring sits snugly around the base of the finger below the knuckle, opening filled by the finger, never an empty ring floating on top of a hand. The matching bracelet wraps naturally around the SAME wrist. Use a three-quarter top view showing both ring and bracelet clearly, cream knit sleeve pulled back, soft daylight. Realistic small jewellery scale. No extra jewellery or duplicated pieces, no text, no logos, no watermark. High-resolution portrait photograph.",
+    "output": "au-007-closeup-v2"
+  },
+  {
+    "key": "au-007",
+    "shot": "mirror",
+    "prompt": "Create one photorealistic Aurora photograph of the TWO-PIECE matching ring and bracelet set in the references. FIRST shows BOTH pieces; SECOND details the ring; THIRD details the bracelet. Preserve the gold interlocking-link motif, smooth links alternating with small clear pavé sections, and rigid oval bracelet. There is NO amber center stone. Both pieces must be present. An ORIGINAL ADULT woman in cream knit with emerald accents taking an iPhone-style mirror selfie. Hold phone in one hand; show the opposite hand resting near waist or collar, with the ring correctly encircling a finger and matching bracelet snugly around that wrist. Both pieces visible together at realistic proportions. Natural fingers, no floating jewellery. No extra jewellery or duplicated pieces, no text, no logos, no watermark. High-resolution portrait photograph.",
+    "output": "au-007-mirror-v2"
+  },
+  {
+    "key": "au-007",
+    "shot": "box",
+    "prompt": "Create one photorealistic Aurora photograph of the TWO-PIECE matching ring and bracelet set in the references. FIRST shows BOTH pieces; SECOND details the ring; THIRD details the bracelet. Preserve the gold interlocking-link motif, smooth links alternating with small clear pavé sections, and rigid oval bracelet. There is NO amber center stone. Both pieces must be present. Place BOTH matching pieces in an open ivory velvet jewellery presentation box under warm diagonal sunset light. Ring mounted in a proper ring slot, bracelet curved around a separate wrist-sized velvet cushion next to it. Both fully visible and separate, fine product detail. No extra jewellery or duplicated pieces, no text, no logos, no watermark. High-resolution portrait photograph.",
+    "output": "au-007-box-v2"
+  },
+  {
+    "key": "au-007",
+    "shot": "studio",
+    "prompt": "Create one photorealistic Aurora photograph of the TWO-PIECE matching ring and bracelet set in the references. FIRST shows BOTH pieces; SECOND details the ring; THIRD details the bracelet. Preserve the gold interlocking-link motif, smooth links alternating with small clear pavé sections, and rigid oval bracelet. There is NO amber center stone. Both pieces must be present. Premium studio photograph of BOTH matching pieces side by side on ivory travertine with a small emerald silk fold, ring at natural finger-sized scale and bracelet at wrist scale, clearly different sizes, both fully visible. Square composition. No extra jewellery or duplicated pieces, no text, no logos, no watermark. High-resolution square photograph.",
+    "output": "au-007-studio-v2"
+  }
+]

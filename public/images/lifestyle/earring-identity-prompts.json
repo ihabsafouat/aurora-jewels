@@ -1,0 +1,34 @@
+[
+  {
+    "key": "au-005",
+    "shot": "mirror",
+    "target": "C:/Users/Ihab/AppData/Local/Temp/codex-clipboard-9dd4b73c-9eca-4105-bc8f-bae71b1393ab.png",
+    "ref": "C:/Users/Ihab/Desktop/accesoires/product 5/25.jpeg",
+    "prompt": "Precise jewelry try-on edit. IMAGE 1 is the ACTUAL PRODUCT, the sole authority for jewelry appearance. IMAGE 2 is the adult model photo to edit. Completely REMOVE the small clover-like earring from image2 and put ONE of the real earrings from image1 on that earlobe instead. Reproduce the actual metal flower: five LARGE elongated irregular spoon-shaped petals, long deep embossed ridges with beaded lines, open gaps, rounded gold dome with a ring of protruding stamens. The petals should have the exact elongated, slightly asymmetric outline in image1, NOT a clover, not a tiny generic flower, not gemstone-encrusted. Use its gold reflective metal, no white stones. The flower must be medium statement size, about 32mm tall and wide, noticeably larger than the existing clover and extending below the lobe. Keep just ONE flower on the visible ear, never the entire pair from the reference. Keep all image2 model identity, expression, face, hand/phone, scarf, clothing, background, lighting and crop unchanged. Make only the localized earring replacement. Product accuracy over stylistic reinterpretation. One photograph only.",
+    "source": "C:\\Users\\Ihab\\.codex\\generated_images\\01a1f075-3e43-7e20-9faf-51d97cc1c148\\exec-dc811c84-1e76-469e-bbb5-619e44da0afc.png"
+  },
+  {
+    "key": "au-005",
+    "shot": "closeup",
+    "target": "C:/Users/Ihab/AppData/Local/Temp/codex-clipboard-b884d252-2b15-4928-a6d8-c492b525b6f6.png",
+    "ref": "C:/Users/Ihab/Desktop/accesoires/product 5/25.jpeg",
+    "prompt": "Use case: precise-object-edit. Image1 is the edit target adult model photo. Image2 is the authoritative photograph of the real earrings. Replace ONLY the incorrect earring in image1 with a faithful photographic rendering of ONE earring from image2. The real flower is FIVE broad irregular obovate petals (not four, not six), slightly cupped and asymmetrical; pronounced embossed branching longitudinal ridges with tiny beaded grooves; mirror-polished warm gold with subtle greenish reflections, not painted enamel; center is a rounded gold bead surrounded by short projecting gold stamens. Preserve the actual five-petal outline and organic spacing seen on ONE of the earrings in image2. No gemstones, no white pavé, no generic daisy, no rounded four-leaf clover. Keep the medium earring size from image1, normal decorative scale about 25–30mm, correctly attached to the same earlobe piercing with natural contact shadow, perspective and gravity. Exactly ONE earring per visible ear. Image2 shows the retail pair; never attach both on one ear. Preserve all model facial features, skin, hair/scarf, outfit, pose, fingers, phone, room, framing, lighting and photo resolution unchanged. No other jewelry, no text or watermark. Do not redesign or simplify the product. One edited photograph only.",
+    "source": "C:\\Users\\Ihab\\.codex\\generated_images\\01a1f075-3e43-7e20-9faf-51d97cc1c148\\exec-ae3cadfc-09fe-472a-9ad7-0348ebad245a.png"
+  },
+  {
+    "key": "au-003",
+    "shot": "mirror",
+    "target": "C:/Users/Ihab/AppData/Local/Temp/codex-clipboard-afb79414-2474-4dc5-b162-9ad04041f74a.png",
+    "ref": "C:/Users/Ihab/Desktop/accesoires/product 3/19.jpeg",
+    "prompt": "Use case: precise-object-edit. Image1 is the edit target adult model photo. Image2 is the authoritative photograph of the real earrings. Replace ONLY the incorrect earring in image1 with a faithful photographic rendering of ONE earring from image2. The real butterfly is a broad flat solid polished gold cut/embossed metal butterfly, with two elongated upper wings rising diagonally and two rounded lower wings, scalloped outer edges with small perforation-like accents, and bold elongated recessed wing-vein slots matching image2. Small segmented central body. No gemstones, no pavé, no filigree wire mesh, no fine lattice, no ornate invented wing pattern. Copy the bold simple raised/recessed vein geometry, exact silhouette, and metal surfaces of ONE real earring in image2. Keep the medium earring size from image1, normal decorative scale about 25–30mm, correctly attached to the same earlobe piercing with natural contact shadow, perspective and gravity. Exactly ONE earring per visible ear. Image2 shows the retail pair; never attach both on one ear. Preserve all model facial features, skin, hair/scarf, outfit, pose, fingers, phone, room, framing, lighting and photo resolution unchanged. No other jewelry, no text or watermark. Do not redesign or simplify the product. One edited photograph only.",
+    "source": "C:\\Users\\Ihab\\.codex\\generated_images\\01a1f075-3e43-7e20-9faf-51d97cc1c148\\exec-1a1f00c6-b3fa-4770-a8b1-22e3da9c7848.png"
+  },
+  {
+    "key": "au-003",
+    "shot": "closeup",
+    "target": "C:/Users/Ihab/AppData/Local/Temp/codex-clipboard-7f954bd6-16e0-4e92-8280-02f8472da01a.png",
+    "ref": "C:/Users/Ihab/Desktop/accesoires/product 3/19.jpeg",
+    "prompt": "Use case: precise-object-edit. Image1 is the edit target adult model photo. Image2 is the authoritative photograph of the real earrings. Replace ONLY the incorrect earring in image1 with a faithful photographic rendering of ONE earring from image2. The real butterfly is a broad flat solid polished gold cut/embossed metal butterfly, with two elongated upper wings rising diagonally and two rounded lower wings, scalloped outer edges with small perforation-like accents, and bold elongated recessed wing-vein slots matching image2. Small segmented central body. No gemstones, no pavé, no filigree wire mesh, no fine lattice, no ornate invented wing pattern. Copy the bold simple raised/recessed vein geometry, exact silhouette, and metal surfaces of ONE real earring in image2. Keep the medium earring size from image1, normal decorative scale about 25–30mm, correctly attached to the same earlobe piercing with natural contact shadow, perspective and gravity. Exactly ONE earring per visible ear. Image2 shows the retail pair; never attach both on one ear. Preserve all model facial features, skin, hair/scarf, outfit, pose, fingers, phone, room, framing, lighting and photo resolution unchanged. No other jewelry, no text or watermark. Do not redesign or simplify the product. One edited photograph only.",
+    "source": "C:\\Users\\Ihab\\.codex\\generated_images\\01a1f075-3e43-7e20-9faf-51d97cc1c148\\exec-b3dc383a-7532-4b5b-af22-e1cd6b128212.png"
+  }
+]

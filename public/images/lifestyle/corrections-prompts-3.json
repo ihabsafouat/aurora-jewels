@@ -1,0 +1,38 @@
+[
+  {
+    "key": "au-010",
+    "shot": "closeup",
+    "prompt": "Edit FIRST image as the scene and identity to preserve. SECOND is retail product reference showing a PAIR; use only ONE COMPLETE ITEM from that pair on each ear. Correct the jewellery only, keeping the same ADULT model, pose, skin texture, lighting, outfit, framing and photographic quality. CRITICAL: the visible ear must have exactly ONE earring at ONE earlobe piercing. Remove the duplicate earring from that same ear and reconstruct natural skin beneath it. No stacked earrings, no extra studs or hoops. Preserve the single earring's exact components/design from SECOND reference (for the dangling floral style, the upper stud and lower flower are connected parts of ONE earring). Make its scale conservative and natural: reduce the present jewellery silhouette substantially, about 45–55% smaller; a single small flower or butterfly must not spread across the cheek or reach the jaw, and the dangling floral style must remain a modest drop. The earring must attach naturally at the earlobe and obey perspective and shadows. No need to show the second ear; if visible it should have only one matching earring. No text or watermark. High-quality portrait.",
+    "output": "au-010-closeup-v2"
+  },
+  {
+    "key": "au-010",
+    "shot": "mirror",
+    "prompt": "Edit FIRST image as the scene and identity to preserve. SECOND is retail product reference showing a PAIR; use only ONE COMPLETE ITEM from that pair on each ear. Correct the jewellery only, keeping the same ADULT model, pose, skin texture, lighting, outfit, framing and photographic quality. CRITICAL: the visible ear must have exactly ONE earring at ONE earlobe piercing. Remove the duplicate earring from that same ear and reconstruct natural skin beneath it. No stacked earrings, no extra studs or hoops. Preserve the single earring's exact components/design from SECOND reference (for the dangling floral style, the upper stud and lower flower are connected parts of ONE earring). Make its scale conservative and natural: reduce the present jewellery silhouette substantially, about 45–55% smaller; a single small flower or butterfly must not spread across the cheek or reach the jaw, and the dangling floral style must remain a modest drop. The earring must attach naturally at the earlobe and obey perspective and shadows. This is a mirror selfie; keep the phone, hands and modest clothes unchanged. No text or watermark. High-quality portrait.",
+    "output": "au-010-mirror-v2"
+  },
+  {
+    "key": "au-002",
+    "shot": "closeup",
+    "prompt": "Correct/recompose FIRST adult-model photograph into a physically convincing wristwatch photo. SECOND is the authoritative watch: petite gold oval ivory dial surrounded by crystals; gold bracelet with white pearl pairs and clear round crystal links. Preserve this exact watch design. The watch must be FASTENED AROUND THE WRIST at the wrist crease, just behind the hand, dial centered on the OUTER/TOP wrist. Make both sides of the pearl/crystal band visibly curve around the wrist and disappear behind it under realistic skin contact and shadows. The bracelet must NOT lie as a straight vertical strip along the forearm, and the dial must NOT be on the middle of the forearm or floating above skin. Use a petite believable watch scale and natural anatomy. Repose the adult model's forearm horizontally with her hand gently resting on an ivory tabletop, viewed from above/three-quarter wrist angle so the watch wraps around a real oval wrist. Frame fingers through forearm; face optional. Same cream knit and green accents, warm natural daylight. No other jewellery, no text, no logos. Photorealistic high-resolution portrait.",
+    "output": "au-002-closeup-v2"
+  },
+  {
+    "key": "au-002",
+    "shot": "mirror",
+    "prompt": "Correct/recompose FIRST adult-model photograph into a physically convincing wristwatch photo. SECOND is the authoritative watch: petite gold oval ivory dial surrounded by crystals; gold bracelet with white pearl pairs and clear round crystal links. Preserve this exact watch design. The watch must be FASTENED AROUND THE WRIST at the wrist crease, just behind the hand, dial centered on the OUTER/TOP wrist. Make both sides of the pearl/crystal band visibly curve around the wrist and disappear behind it under realistic skin contact and shadows. The bracelet must NOT lie as a straight vertical strip along the forearm, and the dial must NOT be on the middle of the forearm or floating above skin. Use a petite believable watch scale and natural anatomy. Keep an elegant original adult woman in a modest cream/green outfit taking a mirror selfie. Hold the phone in the opposite hand, while the watch wrist is raised naturally across the lower chest with back of hand toward the mirror, so the watch sits at the wrist and the curved band is visible. No other jewellery, no text, no logos. Photorealistic high-resolution portrait.",
+    "output": "au-002-mirror-v2"
+  },
+  {
+    "key": "swan-gold-purple",
+    "shot": "closeup",
+    "prompt": "Edit FIRST image, preserving the SAME ADULT model, outfit, pose, lighting and framing. SECOND is the actual swan pendant design reference. Shrink only the swan pendant and its bail to about 45% of their current width and height so this looks like a small delicate everyday pendant, not a large statement necklace. Preserve exact gold-tone swan shape, curved clear-stone neck and purple marquise feather stones. Keep chain naturally draped and resize the connection/bail consistently; pendant must rest on the garment/skin naturally with soft real contact shadows. Reconstruct clothing/skin around the removed larger pendant invisibly. Keep the close-up composition but pendant smaller than a fingernail, delicately centered near the collarbone; no enlarged ornament. No changes to identity or body. No extra jewellery, no text, no watermark.",
+    "output": "swan-gold-purple-closeup-v2"
+  },
+  {
+    "key": "swan-gold-purple",
+    "shot": "mirror",
+    "prompt": "Edit FIRST image, preserving the SAME ADULT model, outfit, pose, lighting and framing. SECOND is the actual swan pendant design reference. Shrink only the swan pendant and its bail to about 45% of their current width and height so this looks like a small delicate everyday pendant, not a large statement necklace. Preserve exact gold-tone swan shape, curved clear-stone neck and purple marquise feather stones. Keep chain naturally draped and resize the connection/bail consistently; pendant must rest on the garment/skin naturally with soft real contact shadows. Reconstruct clothing/skin around the removed larger pendant invisibly. In this waist-up mirror selfie the pendant should be a subtle tiny colored accent, considerably narrower than a visible fingertip, while still recognizable when zoomed. No changes to identity or body. No extra jewellery, no text, no watermark.",
+    "output": "swan-gold-purple-mirror-v2"
+  }
+]

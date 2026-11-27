@@ -1,0 +1,500 @@
+[
+  {
+    "productId": "AU-001",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-001-closeup-v3.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 194170
+  },
+  {
+    "productId": "AU-001",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-001-mirror-v3.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 184286
+  },
+  {
+    "productId": "AU-001",
+    "shot": "box",
+    "url": "/images/lifestyle/au-001-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 326704
+  },
+  {
+    "productId": "AU-002",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-002-closeup-v2.webp",
+    "width": 1535,
+    "height": 1024,
+    "bytes": 271402
+  },
+  {
+    "productId": "AU-002",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-002-mirror-v2.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 200036
+  },
+  {
+    "productId": "AU-002",
+    "shot": "box",
+    "url": "/images/lifestyle/au-002-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 328482
+  },
+  {
+    "productId": "AU-003",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-003-closeup-v4.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 214684
+  },
+  {
+    "productId": "AU-003",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-003-mirror-v4.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 165116
+  },
+  {
+    "productId": "AU-003",
+    "shot": "box",
+    "url": "/images/lifestyle/au-003-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 309576
+  },
+  {
+    "productId": "AU-004",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-004-closeup-v3.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 194614
+  },
+  {
+    "productId": "AU-004",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-004-mirror-v3.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 164604
+  },
+  {
+    "productId": "AU-004",
+    "shot": "box",
+    "url": "/images/lifestyle/au-004-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 335306
+  },
+  {
+    "productId": "AU-005",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-005-closeup-v4.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 228048
+  },
+  {
+    "productId": "AU-005",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-005-mirror-v4.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 218694
+  },
+  {
+    "productId": "AU-005",
+    "shot": "box",
+    "url": "/images/lifestyle/au-005-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 368284
+  },
+  {
+    "productId": "AU-006",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-006-closeup-v3.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 215892
+  },
+  {
+    "productId": "AU-006",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-006-mirror-v3.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 171674
+  },
+  {
+    "productId": "AU-006",
+    "shot": "box",
+    "url": "/images/lifestyle/au-006-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 323172
+  },
+  {
+    "productId": "AU-007",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-007-closeup-v3.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 303836
+  },
+  {
+    "productId": "AU-007",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-007-mirror-v3.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 362142
+  },
+  {
+    "productId": "AU-007",
+    "shot": "box",
+    "url": "/images/lifestyle/au-007-box-v2.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 329810
+  },
+  {
+    "productId": "AU-008",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-008-closeup-v2.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 255910
+  },
+  {
+    "productId": "AU-008",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-008-mirror-v2.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 227532
+  },
+  {
+    "productId": "AU-008",
+    "shot": "box",
+    "url": "/images/lifestyle/au-008-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 360042
+  },
+  {
+    "productId": "AU-009",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-009-closeup.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 301208
+  },
+  {
+    "productId": "AU-009",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-009-mirror.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 240382
+  },
+  {
+    "productId": "AU-009",
+    "shot": "box",
+    "url": "/images/lifestyle/au-009-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 278952
+  },
+  {
+    "productId": "AU-010",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-010-closeup-v3.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 226298
+  },
+  {
+    "productId": "AU-010",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-010-mirror-v3.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 189804
+  },
+  {
+    "productId": "AU-010",
+    "shot": "box",
+    "url": "/images/lifestyle/au-010-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 318578
+  },
+  {
+    "productId": "AU-011",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-011-closeup.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 350342
+  },
+  {
+    "productId": "AU-011",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-011-mirror.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 220554
+  },
+  {
+    "productId": "AU-011",
+    "shot": "box",
+    "url": "/images/lifestyle/au-011-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 321558
+  },
+  {
+    "productId": "AU-012",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-012-closeup.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 262406
+  },
+  {
+    "productId": "AU-012",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-012-mirror.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 266006
+  },
+  {
+    "productId": "AU-012",
+    "shot": "box",
+    "url": "/images/lifestyle/au-012-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 342396
+  },
+  {
+    "productId": "AU-013",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-013-closeup.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 307978
+  },
+  {
+    "productId": "AU-013",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-013-mirror.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 203408
+  },
+  {
+    "productId": "AU-013",
+    "shot": "box",
+    "url": "/images/lifestyle/au-013-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 292926
+  },
+  {
+    "productId": "AU-014",
+    "shot": "closeup",
+    "url": "/images/lifestyle/au-014-closeup.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 266906
+  },
+  {
+    "productId": "AU-014",
+    "shot": "mirror",
+    "url": "/images/lifestyle/au-014-mirror.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 192710
+  },
+  {
+    "productId": "AU-014",
+    "shot": "box",
+    "url": "/images/lifestyle/au-014-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 322780
+  },
+  {
+    "productId": "AU-015",
+    "variantId": "swan-gold-purple",
+    "shot": "closeup",
+    "url": "/images/lifestyle/swan-gold-purple-closeup-v2.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 235022
+  },
+  {
+    "productId": "AU-015",
+    "variantId": "swan-gold-purple",
+    "shot": "mirror",
+    "url": "/images/lifestyle/swan-gold-purple-mirror-v2.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 190724
+  },
+  {
+    "productId": "AU-015",
+    "variantId": "swan-gold-purple",
+    "shot": "box",
+    "url": "/images/lifestyle/swan-gold-purple-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 285026
+  },
+  {
+    "productId": "AU-015",
+    "variantId": "swan-gold-pink",
+    "shot": "closeup",
+    "url": "/images/lifestyle/swan-gold-pink-closeup-v2.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 276074
+  },
+  {
+    "productId": "AU-015",
+    "variantId": "swan-gold-pink",
+    "shot": "mirror",
+    "url": "/images/lifestyle/swan-gold-pink-mirror-v2.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 234712
+  },
+  {
+    "productId": "AU-015",
+    "variantId": "swan-gold-pink",
+    "shot": "box",
+    "url": "/images/lifestyle/swan-gold-pink-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 289900
+  },
+  {
+    "productId": "AU-016",
+    "variantId": "tulipe-gold-multicolor",
+    "shot": "closeup",
+    "url": "/images/lifestyle/tulipe-gold-multicolor-closeup.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 229168
+  },
+  {
+    "productId": "AU-016",
+    "variantId": "tulipe-gold-multicolor",
+    "shot": "mirror",
+    "url": "/images/lifestyle/tulipe-gold-multicolor-mirror.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 104732
+  },
+  {
+    "productId": "AU-016",
+    "variantId": "tulipe-gold-multicolor",
+    "shot": "box",
+    "url": "/images/lifestyle/tulipe-gold-multicolor-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 336092
+  },
+  {
+    "productId": "AU-016",
+    "variantId": "tulipe-gold-red-green",
+    "shot": "closeup",
+    "url": "/images/lifestyle/tulipe-gold-red-green-closeup.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 262590
+  },
+  {
+    "productId": "AU-016",
+    "variantId": "tulipe-gold-red-green",
+    "shot": "mirror",
+    "url": "/images/lifestyle/tulipe-gold-red-green-mirror.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 138022
+  },
+  {
+    "productId": "AU-016",
+    "variantId": "tulipe-gold-red-green",
+    "shot": "box",
+    "url": "/images/lifestyle/tulipe-gold-red-green-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 314866
+  },
+  {
+    "productId": "AU-016",
+    "variantId": "tulipe-gold-aqua",
+    "shot": "closeup",
+    "url": "/images/lifestyle/tulipe-gold-aqua-closeup.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 240752
+  },
+  {
+    "productId": "AU-016",
+    "variantId": "tulipe-gold-aqua",
+    "shot": "mirror",
+    "url": "/images/lifestyle/tulipe-gold-aqua-mirror.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 123114
+  },
+  {
+    "productId": "AU-016",
+    "variantId": "tulipe-gold-aqua",
+    "shot": "box",
+    "url": "/images/lifestyle/tulipe-gold-aqua-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 249302
+  },
+  {
+    "productId": "AU-016",
+    "variantId": "tulipe-silver-blue",
+    "shot": "closeup",
+    "url": "/images/lifestyle/tulipe-silver-blue-closeup.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 251344
+  },
+  {
+    "productId": "AU-016",
+    "variantId": "tulipe-silver-blue",
+    "shot": "mirror",
+    "url": "/images/lifestyle/tulipe-silver-blue-mirror.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 115806
+  },
+  {
+    "productId": "AU-016",
+    "variantId": "tulipe-silver-blue",
+    "shot": "box",
+    "url": "/images/lifestyle/tulipe-silver-blue-box.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 299474
+  }
+]

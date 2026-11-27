@@ -1,0 +1,62 @@
+[
+  {
+    "key": "au-001",
+    "shot": "closeup",
+    "output": "au-001-closeup-v2",
+    "references": [
+      "C:/Users/Ihab/Documents/Codex/2026-11-18/can/outputs/Aurora-Nextjs-localized/public/images/lifestyle/au-001-closeup.webp",
+      "C:/Users/Ihab/Documents/Codex/2026-11-18/can/outputs/Aurora-Nextjs-localized/public/products/product-01-1.webp"
+    ],
+    "prompt": "Edit FIRST image as the scene and identity to preserve. SECOND is retail product reference showing a PAIR; use only ONE COMPLETE ITEM from that pair on each ear. Correct the jewellery only, keeping the same ADULT model, pose, skin texture, lighting, outfit, framing and photographic quality. CRITICAL: the visible ear must have exactly ONE earring at ONE earlobe piercing. Remove the duplicate earring from that same ear and reconstruct natural skin beneath it. No stacked earrings, no extra studs or hoops. Preserve the single earring's exact components/design from SECOND reference (for the dangling floral style, the upper stud and lower flower are connected parts of ONE earring). Make its scale conservative and natural: a tiny starfish stud, about one third of the earlobe width. The earring must attach naturally at the earlobe and obey perspective and shadows. No need to show the second ear; if visible it should have only one matching earring. No text or watermark. High-quality portrait."
+  },
+  {
+    "key": "au-001",
+    "shot": "mirror",
+    "output": "au-001-mirror-v2",
+    "references": [
+      "C:/Users/Ihab/Documents/Codex/2026-11-18/can/outputs/Aurora-Nextjs-localized/public/images/lifestyle/au-001-mirror.webp",
+      "C:/Users/Ihab/Documents/Codex/2026-11-18/can/outputs/Aurora-Nextjs-localized/public/products/product-01-1.webp"
+    ],
+    "prompt": "Edit FIRST image as the scene and identity to preserve. SECOND is retail product reference showing a PAIR; use only ONE COMPLETE ITEM from that pair on each ear. Correct the jewellery only, keeping the same ADULT model, pose, skin texture, lighting, outfit, framing and photographic quality. CRITICAL: the visible ear must have exactly ONE earring at ONE earlobe piercing. Remove the duplicate earring from that same ear and reconstruct natural skin beneath it. No stacked earrings, no extra studs or hoops. Preserve the single earring's exact components/design from SECOND reference (for the dangling floral style, the upper stud and lower flower are connected parts of ONE earring). Make its scale conservative and natural: a tiny starfish stud, about one third of the earlobe width. The earring must attach naturally at the earlobe and obey perspective and shadows. This is a mirror selfie; keep the phone, hands and modest clothes unchanged. No text or watermark. High-quality portrait."
+  },
+  {
+    "key": "au-003",
+    "shot": "closeup",
+    "output": "au-003-closeup-v2",
+    "references": [
+      "C:/Users/Ihab/Documents/Codex/2026-11-18/can/outputs/Aurora-Nextjs-localized/public/images/lifestyle/au-003-closeup.webp",
+      "C:/Users/Ihab/Documents/Codex/2026-11-18/can/outputs/Aurora-Nextjs-localized/public/products/product-03-1.webp"
+    ],
+    "prompt": "Edit FIRST image as the scene and identity to preserve. SECOND is retail product reference showing a PAIR; use only ONE COMPLETE ITEM from that pair on each ear. Correct the jewellery only, keeping the same ADULT model, pose, skin texture, lighting, outfit, framing and photographic quality. CRITICAL: the visible ear must have exactly ONE earring at ONE earlobe piercing. Remove the duplicate earring from that same ear and reconstruct natural skin beneath it. No stacked earrings, no extra studs or hoops. Preserve the single earring's exact components/design from SECOND reference (for the dangling floral style, the upper stud and lower flower are connected parts of ONE earring). Make its scale conservative and natural: reduce the present jewellery silhouette substantially, about 45–55% smaller; a single small flower or butterfly must not spread across the cheek or reach the jaw, and the dangling floral style must remain a modest drop. The earring must attach naturally at the earlobe and obey perspective and shadows. No need to show the second ear; if visible it should have only one matching earring. No text or watermark. High-quality portrait."
+  },
+  {
+    "key": "au-003",
+    "shot": "mirror",
+    "output": "au-003-mirror-v2",
+    "references": [
+      "C:/Users/Ihab/Documents/Codex/2026-11-18/can/outputs/Aurora-Nextjs-localized/public/images/lifestyle/au-003-mirror.webp",
+      "C:/Users/Ihab/Documents/Codex/2026-11-18/can/outputs/Aurora-Nextjs-localized/public/products/product-03-1.webp"
+    ],
+    "prompt": "Edit FIRST image as the scene and identity to preserve. SECOND is retail product reference showing a PAIR; use only ONE COMPLETE ITEM from that pair on each ear. Correct the jewellery only, keeping the same ADULT model, pose, skin texture, lighting, outfit, framing and photographic quality. CRITICAL: the visible ear must have exactly ONE earring at ONE earlobe piercing. Remove the duplicate earring from that same ear and reconstruct natural skin beneath it. No stacked earrings, no extra studs or hoops. Preserve the single earring's exact components/design from SECOND reference (for the dangling floral style, the upper stud and lower flower are connected parts of ONE earring). Make its scale conservative and natural: reduce the present jewellery silhouette substantially, about 45–55% smaller; a single small flower or butterfly must not spread across the cheek or reach the jaw, and the dangling floral style must remain a modest drop. The earring must attach naturally at the earlobe and obey perspective and shadows. This is a mirror selfie; keep the phone, hands and modest clothes unchanged. No text or watermark. High-quality portrait."
+  },
+  {
+    "key": "au-004",
+    "shot": "closeup",
+    "output": "au-004-closeup-v2",
+    "references": [
+      "C:/Users/Ihab/Documents/Codex/2026-11-18/can/outputs/Aurora-Nextjs-localized/public/images/lifestyle/au-004-closeup.webp",
+      "C:/Users/Ihab/Documents/Codex/2026-11-18/can/outputs/Aurora-Nextjs-localized/public/products/product-04-1.webp"
+    ],
+    "prompt": "Edit FIRST image as the scene and identity to preserve. SECOND is retail product reference showing a PAIR; use only ONE COMPLETE ITEM from that pair on each ear. Correct the jewellery only, keeping the same ADULT model, pose, skin texture, lighting, outfit, framing and photographic quality. CRITICAL: the visible ear must have exactly ONE earring at ONE earlobe piercing. Remove the duplicate earring from that same ear and reconstruct natural skin beneath it. No stacked earrings, no extra studs or hoops. Preserve the single earring's exact components/design from SECOND reference (for the dangling floral style, the upper stud and lower flower are connected parts of ONE earring). Make its scale conservative and natural: reduce the present jewellery silhouette substantially, about 45–55% smaller; a single small flower or butterfly must not spread across the cheek or reach the jaw, and the dangling floral style must remain a modest drop. The earring must attach naturally at the earlobe and obey perspective and shadows. No need to show the second ear; if visible it should have only one matching earring. No text or watermark. High-quality portrait."
+  },
+  {
+    "key": "au-004",
+    "shot": "mirror",
+    "output": "au-004-mirror-v2",
+    "references": [
+      "C:/Users/Ihab/Documents/Codex/2026-11-18/can/outputs/Aurora-Nextjs-localized/public/images/lifestyle/au-004-mirror.webp",
+      "C:/Users/Ihab/Documents/Codex/2026-11-18/can/outputs/Aurora-Nextjs-localized/public/products/product-04-1.webp"
+    ],
+    "prompt": "Edit FIRST image as the scene and identity to preserve. SECOND is retail product reference showing a PAIR; use only ONE COMPLETE ITEM from that pair on each ear. Correct the jewellery only, keeping the same ADULT model, pose, skin texture, lighting, outfit, framing and photographic quality. CRITICAL: the visible ear must have exactly ONE earring at ONE earlobe piercing. Remove the duplicate earring from that same ear and reconstruct natural skin beneath it. No stacked earrings, no extra studs or hoops. Preserve the single earring's exact components/design from SECOND reference (for the dangling floral style, the upper stud and lower flower are connected parts of ONE earring). Make its scale conservative and natural: reduce the present jewellery silhouette substantially, about 45–55% smaller; a single small flower or butterfly must not spread across the cheek or reach the jaw, and the dangling floral style must remain a modest drop. The earring must attach naturally at the earlobe and obey perspective and shadows. This is a mirror selfie; keep the phone, hands and modest clothes unchanged. No text or watermark. High-quality portrait."
+  }
+]

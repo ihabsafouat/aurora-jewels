@@ -5,7 +5,7 @@ import {translateText,type Language} from "./i18n";
 type Review={id:string;productId:string;author:string;rating:number;body:string;date:string};
 const key="aurora-product-reviews-v1";
 function readReviews():Review[]{try{return JSON.parse(localStorage.getItem(key)||"[]")}catch{return []}}
-export default function ProductReviews({productId,products=[],admin=false,language="en"}:{productId?:string;products?:Product[];admin?:boolean;language?:Language}){
+export default function ProductReviews({productId,products=[],admin=false,language="ar"}:{productId?:string;products?:Product[];admin?:boolean;language?:Language}){
  const [reviews,setReviews]=useState<Review[]>([]);const [selected,setSelected]=useState(productId||products[0]?.id||"");const [author,setAuthor]=useState("");const [rating,setRating]=useState("5");const [body,setBody]=useState("");const [notice,setNotice]=useState("");
  const t=(text:string)=>translateText(text,language);
  useEffect(()=>{const sync=()=>setReviews(readReviews());sync();window.addEventListener("storage",sync);window.addEventListener("aurora-reviews-updated",sync);return()=>{window.removeEventListener("storage",sync);window.removeEventListener("aurora-reviews-updated",sync)}},[]);

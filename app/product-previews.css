@@ -1,0 +1,22 @@
+/* Clear product photography: no image blending or text over the jewellery. */
+.product-media-card{position:relative;isolation:isolate;border-radius:10px;overflow:hidden;background:#f0eee6}
+.product-media-card .product-image{margin:0;overflow:hidden;position:relative}
+.product-media-card .product-image img,.standalone-related-image img{mix-blend-mode:normal;filter:none;border-radius:0;transition:opacity .28s ease,transform .5s ease}
+.standalone-related-image{border-radius:10px;box-shadow:none;isolation:isolate}
+.product-media-card .card-primary,.standalone-related-image .card-primary{opacity:1}
+.product-media-card .card-secondary,.standalone-related-image .card-secondary{opacity:0;pointer-events:none}
+.product-media-card .heart-icon{color:var(--green);filter:none;background:#fffdf4df;padding:6px;width:30px;height:30px;border-radius:50%}
+.product-media-card .hover-quick-add{opacity:1;transform:none;pointer-events:auto;background:#143d32f2;border-radius:4px}
+.aurora-product-card .product-info{align-items:flex-start;padding-top:14px;gap:14px}
+.aurora-product-card .product-category{display:block;margin-bottom:6px}
+.aurora-product-card .product-name{display:block;font:400 17px/1.35 var(--serif);text-align:start;text-decoration:none}
+.aurora-product-card .product-price{font-size:12px;padding-top:19px;flex-shrink:0}
+@media(hover:hover) and (pointer:fine){
+ .product-media-card .hover-quick-add{opacity:0;transform:translateY(8px);pointer-events:none}
+ .product-media-card:hover .hover-quick-add,.product-media-card:focus-within .hover-quick-add{opacity:1;transform:none;pointer-events:auto}
+ .product-media-card:has(.card-secondary):hover .card-primary,.product-media-card:has(.card-secondary):focus-within .card-primary,.standalone-related-card:has(.card-secondary):hover .card-primary,.standalone-related-card:has(.card-secondary):focus-visible .card-primary{opacity:0}
+ .product-media-card:hover .card-secondary,.product-media-card:focus-within .card-secondary,.standalone-related-card:hover .card-secondary,.standalone-related-card:focus-visible .card-secondary{opacity:1}
+}
+@media(hover:none){.product-media-card .card-secondary,.standalone-related-image .card-secondary{display:none}}
+@media(max-width:600px){.aurora-product-card .product-name{font-size:14px}.aurora-product-card .product-price{font-size:11px}.aurora-product-card .product-info{gap:8px;flex-wrap:wrap}.aurora-product-card .product-price{padding-top:0}}
+@media(prefers-reduced-motion:reduce){.product-media-card img,.standalone-related-image img,.product-media-card .hover-quick-add{transition:none!important}}
