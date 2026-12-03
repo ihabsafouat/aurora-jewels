@@ -4,6 +4,13 @@ export const WHATSAPP_DISPLAY = "+212 6 26 38 10 80";
 export const INSTAGRAM_URL = "https://www.instagram.com/aurora_morroco/";
 export const INSTAGRAM_HANDLE = "@aurora_morroco";
 
+// Order notifications (Telegram + email + Google Sheet log).
+// Paste the Google Apps Script web-app URL here after setup — see planning/order-notifications-setup.md.
+// While it is empty, nothing is sent and the site works exactly as before.
+export const ORDER_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbze1xfGQgEkczcxd3Qd48vW1etc_cWBNn8g7j4a7fnVS3Kf09AAc78JGCKi7emzdhQM/exec";
+// Optional: a word you also set in the script, so only your site can post orders. Leave "" to skip.
+export const ORDER_WEBHOOK_SECRET = "";
+
 export function whatsappLink(text?: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}${text ? `?text=${encodeURIComponent(text)}` : ""}`;
 }
@@ -17,6 +24,7 @@ type OrderForMessage = {
   items: { name: string; qty: number; price: number }[];
   shippingFee?: number;
   total: number;
+  deliveryLocation?: string;
 };
 
 const dh = (value: number) => `${Math.round(value * 100) / 100} DH`;
@@ -53,5 +61,28 @@ export function saveOrderToNetlify(order: OrderForMessage) {
     method: "POST",
     headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body: body.toString(),
+  }).catch(() => undefined);
+}
+
+// Sends the order to your Google Apps Script, which logs it to a Google Sheet,
+// emails you, and pings your Telegram. text/plain keeps it a "simple" request (no CORS preflight);
+// we do not read the reply, so a blocked response does not matter — the order still arrives.
+export function saveOrderToWebhook(order: OrderForMessage) {
+  if (!ORDER_WEBHOOK_URL) return;
+  const payload = {
+    secret: ORDER_WEBHOOK_SECRET,
+    id: order.id,
+    name: `${order.first} ${order.last}`,
+    phone: order.phone,
+    city: order.deliveryLocation ?? "",
+    address: order.address,
+    items: order.items.map(item => ({ name: item.name, qty: item.qty, price: item.price })),
+    shippingFee: order.shippingFee ?? 0,
+    total: order.total,
+  };
+  return fetch(ORDER_WEBHOOK_URL, {
+    method: "POST",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },
+    body: JSON.stringify(payload),
   }).catch(() => undefined);
 }
