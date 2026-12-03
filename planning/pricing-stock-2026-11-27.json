@@ -1,0 +1,355 @@
+{
+  "currency": "MAD",
+  "status": "Local website: product prices exclude delivery; owner-confirmed courier rates charged at checkout.",
+  "delivery": {
+    "customerCharge": "Based on destination, added after item discounts",
+    "rates": {
+      "casablanca": 20,
+      "otherMajorCities": 35,
+      "rural": 45
+    },
+    "packagingPerOrder": 8
+  },
+  "scenario": {
+    "adsPerDeliveredOrder": 35,
+    "failedDeliveryAllowance": 10,
+    "notes": "These two figures are planning assumptions. Contributions exclude tax, payment/COD fees, labour and overhead."
+  },
+  "inventory": {
+    "unitsIncludingDraft": 26,
+    "wholesaleValueIncludingDraft": 640,
+    "liveUnits": 25,
+    "liveWholesaleValue": 565
+  },
+  "products": [
+    {
+      "id": "AU-001",
+      "name": "Starfish Gold Studs",
+      "cost": 5,
+      "stock": 2,
+      "retail": 0,
+      "giftOnly": true,
+      "active": true
+    },
+    {
+      "id": "AU-002",
+      "name": "Golden Hour Watch",
+      "cost": 82,
+      "stock": 1,
+      "retail": 204,
+      "giftOnly": false,
+      "active": true
+    },
+    {
+      "id": "AU-003",
+      "name": "Papillon Butterfly Earrings",
+      "cost": 15,
+      "stock": 1,
+      "retail": 44,
+      "giftOnly": false,
+      "active": true
+    },
+    {
+      "id": "AU-004",
+      "name": "Golden Bloom Earrings",
+      "cost": 5,
+      "stock": 2,
+      "retail": 0,
+      "giftOnly": true,
+      "active": true
+    },
+    {
+      "id": "AU-005",
+      "name": "Iridescent Petal Earrings",
+      "cost": 20,
+      "stock": 2,
+      "retail": 64,
+      "giftOnly": false,
+      "active": true
+    },
+    {
+      "id": "AU-006",
+      "name": "Plumeria Blossom Earrings",
+      "cost": 20,
+      "stock": 1,
+      "retail": 64,
+      "giftOnly": false,
+      "active": true
+    },
+    {
+      "id": "AU-007",
+      "name": "Chain Ring & Bracelet Set",
+      "cost": 45,
+      "stock": 1,
+      "retail": 114,
+      "giftOnly": false,
+      "active": true
+    },
+    {
+      "id": "AU-008",
+      "name": "Blue Lagoon Flower Earrings",
+      "cost": 20,
+      "stock": 3,
+      "retail": 64,
+      "giftOnly": false,
+      "active": true
+    },
+    {
+      "id": "AU-009",
+      "name": "Golden Hand Chain",
+      "cost": 15,
+      "stock": 1,
+      "retail": 44,
+      "giftOnly": false,
+      "active": true
+    },
+    {
+      "id": "AU-010",
+      "name": "Garden Party Flower Earrings",
+      "cost": 5,
+      "stock": 1,
+      "retail": 0,
+      "giftOnly": true,
+      "active": true
+    },
+    {
+      "id": "AU-011",
+      "name": "Twilight Shell Pendant Necklace",
+      "cost": 38,
+      "stock": 1,
+      "retail": 94,
+      "giftOnly": false,
+      "active": true
+    },
+    {
+      "id": "AU-012",
+      "name": "Golden Texture Bangle Set",
+      "cost": 45,
+      "stock": 1,
+      "retail": 114,
+      "giftOnly": false,
+      "active": true
+    },
+    {
+      "id": "AU-013",
+      "name": "Heritage Hinged Bangle",
+      "cost": 45,
+      "stock": 1,
+      "retail": 114,
+      "giftOnly": false,
+      "active": true
+    },
+    {
+      "id": "AU-014",
+      "name": "Mosaic Openwork Bangles",
+      "cost": 45,
+      "stock": 1,
+      "retail": 114,
+      "giftOnly": false,
+      "active": true
+    },
+    {
+      "id": "AU-015",
+      "name": "Swan Crystal Pendant Necklace",
+      "cost": 15,
+      "stock": 2,
+      "retail": 44,
+      "giftOnly": false,
+      "active": true
+    },
+    {
+      "id": "AU-016",
+      "name": "Tulipe Bracelet",
+      "cost": 15,
+      "stock": 4,
+      "retail": 44,
+      "giftOnly": false,
+      "active": true
+    },
+    {
+      "id": "AU-017",
+      "name": "Tulipe Rose Four-Piece Set",
+      "cost": 75,
+      "stock": 1,
+      "retail": 184,
+      "giftOnly": false,
+      "active": false
+    }
+  ],
+  "bundles": [
+    {
+      "id": "swan-tulipe",
+      "title": "Swan & Tulipe Duo",
+      "ids": [
+        "AU-015",
+        "AU-016"
+      ],
+      "price": 79,
+      "wholesale": 30,
+      "separate": 88,
+      "saving": 9,
+      "scenarioContribution": -4
+    },
+    {
+      "id": "flower-duo",
+      "title": "Flower Earring Duo",
+      "ids": [
+        "AU-005",
+        "AU-008"
+      ],
+      "price": 119,
+      "wholesale": 40,
+      "separate": 128,
+      "saving": 9,
+      "scenarioContribution": 26
+    },
+    {
+      "id": "golden-style",
+      "title": "Golden Style Trio",
+      "ids": [
+        "AU-007",
+        "AU-003"
+      ],
+      "price": 149,
+      "wholesale": 60,
+      "separate": 158,
+      "saving": 9,
+      "scenarioContribution": 31
+    },
+    {
+      "id": "swan-butterfly",
+      "title": "Swan & Butterfly Duo",
+      "ids": [
+        "AU-015",
+        "AU-003"
+      ],
+      "price": 79,
+      "wholesale": 30,
+      "separate": 88,
+      "saving": 9,
+      "scenarioContribution": -4
+    },
+    {
+      "id": "tulipe-petal",
+      "title": "Tulipe & Petal Duo",
+      "ids": [
+        "AU-016",
+        "AU-005"
+      ],
+      "price": 99,
+      "wholesale": 35,
+      "separate": 108,
+      "saving": 9,
+      "scenarioContribution": 11
+    },
+    {
+      "id": "shell-tulipe",
+      "title": "Shell & Tulipe Duo",
+      "ids": [
+        "AU-011",
+        "AU-016"
+      ],
+      "price": 129,
+      "wholesale": 53,
+      "separate": 138,
+      "saving": 9,
+      "scenarioContribution": 23
+    },
+    {
+      "id": "watch-swan",
+      "title": "Golden Hour & Swan Duo",
+      "ids": [
+        "AU-002",
+        "AU-015"
+      ],
+      "price": 229,
+      "wholesale": 97,
+      "separate": 248,
+      "saving": 19,
+      "scenarioContribution": 74
+    },
+    {
+      "id": "watch-tulipe",
+      "title": "Golden Hour & Tulipe Duo",
+      "ids": [
+        "AU-002",
+        "AU-016"
+      ],
+      "price": 229,
+      "wholesale": 97,
+      "separate": 248,
+      "saving": 19,
+      "scenarioContribution": 74
+    },
+    {
+      "id": "heritage-plumeria",
+      "title": "Heritage & Blossom Duo",
+      "ids": [
+        "AU-013",
+        "AU-006"
+      ],
+      "price": 159,
+      "wholesale": 65,
+      "separate": 178,
+      "saving": 19,
+      "scenarioContribution": 36
+    },
+    {
+      "id": "mosaic-butterfly",
+      "title": "Mosaic & Butterfly Duo",
+      "ids": [
+        "AU-014",
+        "AU-003"
+      ],
+      "price": 149,
+      "wholesale": 60,
+      "separate": 158,
+      "saving": 9,
+      "scenarioContribution": 31
+    },
+    {
+      "id": "texture-petal",
+      "title": "Texture & Petal Duo",
+      "ids": [
+        "AU-012",
+        "AU-005"
+      ],
+      "price": 159,
+      "wholesale": 65,
+      "separate": 178,
+      "saving": 19,
+      "scenarioContribution": 36
+    },
+    {
+      "id": "hand-swan",
+      "title": "Hand Chain & Swan Duo",
+      "ids": [
+        "AU-009",
+        "AU-015"
+      ],
+      "price": 79,
+      "wholesale": 30,
+      "separate": 88,
+      "saving": 9,
+      "scenarioContribution": -4
+    }
+  ],
+  "pending": [
+    "Photograph for the draft Tulipe rose four-piece pack",
+    "Actual advertising and failed-delivery costs",
+    "Shared server-side product/order storage before live advertising"
+  ],
+  "giftPolicy": {
+    "thresholdAfterDiscounts": 149,
+    "onePairPerOrder": true,
+    "whileStockLasts": true,
+    "initialPairs": 5,
+    "wholesalePerPair": 5,
+    "ids": [
+      "AU-001",
+      "AU-004",
+      "AU-010"
+    ]
+  },
+  "bundleNotes": "Product pages show matching bundles. 79 DH duos are basket-building offers with thin or negative contribution if a full 35 DH acquisition cost is attributed to that order. Shipping charged separately."
+}

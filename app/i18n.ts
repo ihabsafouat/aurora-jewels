@@ -4,6 +4,8 @@ export type Language = "en" | "fr" | "ar";
 // supplies French (Morocco) and Arabic (Morocco) equivalents without changing
 // product IDs, order IDs, currency values, or the underlying status values.
 const glossary: Record<string, [string, string]> = {
+"Rose color preview":["Aperçu de la couleur rose","معاينة باللون الوردي"],
+"A rose-pink Tulipe set with a necklace, bracelet, pearl-accent ring and one pair of tulip earrings in a gold-tone finish. The image is a rose-color preview of the same design.":["Un ensemble Tulipe rose avec collier, bracelet, bague ornée d’une perle et une paire de boucles tulipe, finition dorée. L’image illustre ce même modèle en rose.","طقم توليب وردي يضم قلادة وسواراً وخاتماً مزيناً بلؤلؤة وزوج أقراط توليب بلمسة ذهبية. الصورة معاينة لهذا التصميم باللون الوردي."],
 "Pair it beautifully, save together":["Associez vos bijoux et économisez","نسّقي قطعكِ ووفّري مع الباقات"],
 "This piece on its own":["Ce bijou seul","سعر هذه القطعة وحدها"],
 "Or compare the bundles below":["Ou comparez les lots ci-dessous","أو قارني الباقات أدناه"],
@@ -254,6 +256,13 @@ const glossary: Record<string, [string, string]> = {
   "A polished pair of everyday huggies with a subtle organic curve and a secure hinge clasp.": ["Des créoles lisses pour tous les jours, aux courbes naturelles et au fermoir charnière sécurisé.", "أقراط حلقية مصقولة للاستخدام اليومي بانحناءة طبيعية ناعمة وقفل مفصلي آمن."],
   "A tiny star set with white stones sits on a fine gold chain, like a small reminder to look up.": ["Une petite étoile sertie de pierres blanches sur une chaîne fine, comme une invitation à lever les yeux.", "نجمة صغيرة مرصعة بأحجار بيضاء على سلسلة ذهبية رقيقة، كتذكير لطيف بأن تنظري إلى الأعلى."],
   "A graceful line of brilliant-cut stones with an adjustable clasp. Made for evening and beyond.": ["Une ligne élégante de pierres brillantes avec fermoir réglable. Pour les soirées et bien plus.", "صف أنيق من الأحجار اللامعة بقفل قابل للتعديل. للسهرات وما بعدها."],
+  "Chat with us on WhatsApp": ["Écrivez-nous sur WhatsApp", "راسلينا على واتساب"],
+  "Confirm on WhatsApp": ["Confirmer sur WhatsApp", "أكدي طلبك على واتساب"],
+  "Send your order to us on WhatsApp so we can confirm it quickly.": ["Envoyez-nous votre commande sur WhatsApp pour une confirmation rapide.", "أرسلي لنا طلبك على واتساب لنؤكده بسرعة."],
+  "The fastest way to reach us: orders, prices and gift advice.": ["Le moyen le plus rapide de nous joindre : commandes, prix et idées cadeaux.", "أسرع طريقة للتواصل معنا: الطلبات والأسعار وأفكار الهدايا."],
+  "Send on WhatsApp": ["Envoyer sur WhatsApp", "إرسال عبر واتساب"],
+  "WhatsApp should open with your message ready to send.": ["WhatsApp devrait s’ouvrir avec votre message prêt à être envoyé.", "من المفترض أن يفتح واتساب برسالتك جاهزة للإرسال."],
+  "Follow us on Instagram": ["Suivez-nous sur Instagram", "تابعينا على إنستغرام"],
 };
 
 const reverse = new Map<string, string>();

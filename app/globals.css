@@ -432,3 +432,13 @@
 @media(prefers-reduced-motion:reduce){.aurora-hover-card,.aurora-hover-card::after,.aurora-hover-content,.aurora-hover-copy,.aurora-hover-action,.hover-quick-add,.aurora-hover-card img{transition:none!important;animation:none!important}}
 
 .checkout-form select{width:100%;min-height:46px;padding:12px;background:var(--paper);border:1px solid var(--line);border-radius:4px;color:var(--green);font:inherit;font-size:16px;}
+
+/* WhatsApp: floating button, checkout confirmation */
+.whatsapp-float{position:fixed;bottom:18px;right:18px;z-index:60;display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;border-radius:999px;padding:12px 16px;font-size:13px;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.18);text-decoration:none}
+.whatsapp-float:hover{background:#1ebe5a}
+[dir=rtl] .whatsapp-float{right:auto;left:18px}
+@media (max-width:640px){.whatsapp-float span{display:none}.whatsapp-float{padding:14px}}
+.whatsapp-confirm{background:#25d366;color:#fff;margin-bottom:10px}
+.whatsapp-confirm:hover{background:#1ebe5a}
+.whatsapp-confirm-note{font-size:13px;line-height:1.6;margin:14px 0 10px}
+.footer-col a svg{vertical-align:-2px;margin-inline-end:4px}
