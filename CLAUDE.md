@@ -39,11 +39,16 @@ Business context for all of them: `.agents/product-marketing.md` and `.agents/br
 
 ## Key numbers (update when they change)
 
-- Packaging per order: 8 MAD. Courier: Casablanca 20, other major cities 35, rural 45 MAD.
-- Planning assumptions: failed-delivery allowance 10 MAD/order; target ad cost ≤ 35–50 MAD per delivered order.
-- Break-even ad cost per delivered order = price − product cost − 8 − 10 (− delivery if delivery is free).
-  At 44 MAD retail it is 11 MAD, which ads cannot hit, so **items under 99 MAD are never advertised alone**.
-- Budget caps live in `finance/budget.md`. Ledger in `finance/ledger.csv`.
+- Products are **gold-tone stainless steel** (acier inoxydable, ne noircit pas) — confirmed, say it on site and in posts.
+  Sourced, **not made in Morocco**: never claim handmade or made-in-Morocco. New pieces are also stainless steel.
+- **Monthly budget: 200 DH** (packaging + a little content; not an ad budget). Growth is organic for now; restock is
+  funded by clearance cash. Caps in `finance/budget.md`, ledger in `finance/ledger.csv`.
+- Packaging per order: 8 DH. Courier: Casablanca 20, other major cities 35, rural 45 DH.
+- Refused parcel: 0 DH if declined unopened, 10 DH only if opened and returned (rare for organic clearance).
+- Break-even ad cost per delivered order = price − product cost − 8 − (opened-return allowance) (− delivery if free).
+  Thin items can't carry ads, so **items under ~99 DH are never advertised alone** (bundle them or sell organically).
+- Clearance prices (Dec 2026): small pieces 39, nicer earrings 45, pendant 69, bracelets/sets 89, 4-piece set 139 DH;
+  the Golden Hour Watch is kept out of the sale. Bundle: any 2 of the 89 DH bracelets/sets for 149 DH.
 
 ## Repo facts the team must know
 

@@ -1,16 +1,13 @@
+// Clearance bundle: any 2 of the gold-tone bracelets/sets (AU-007/012/013/014,
+// all 89 DH) together for 149 DH. All pairs enumerated so the discount applies
+// automatically whichever two the customer picks.
 export const bundleDeals=[
- {id:"swan-tulipe",title:"Swan & Tulipe Duo",ids:["AU-015","AU-016"],price:79},
- {id:"flower-duo",title:"Flower Earring Duo",ids:["AU-005","AU-008"],price:119},
- {id:"golden-style",title:"Golden Style Trio",ids:["AU-007","AU-003"],price:149},
- {id:"swan-butterfly",title:"Swan & Butterfly Duo",ids:["AU-015","AU-003"],price:79},
- {id:"tulipe-petal",title:"Tulipe & Petal Duo",ids:["AU-016","AU-005"],price:99},
- {id:"shell-tulipe",title:"Shell & Tulipe Duo",ids:["AU-011","AU-016"],price:129},
- {id:"watch-swan",title:"Golden Hour & Swan Duo",ids:["AU-002","AU-015"],price:229},
- {id:"watch-tulipe",title:"Golden Hour & Tulipe Duo",ids:["AU-002","AU-016"],price:229},
- {id:"heritage-plumeria",title:"Heritage & Blossom Duo",ids:["AU-013","AU-006"],price:159},
- {id:"mosaic-butterfly",title:"Mosaic & Butterfly Duo",ids:["AU-014","AU-003"],price:149},
- {id:"texture-petal",title:"Texture & Petal Duo",ids:["AU-012","AU-005"],price:159},
- {id:"hand-swan",title:"Hand Chain & Swan Duo",ids:["AU-009","AU-015"],price:79},
+ {id:"sets-12-13",title:"2 bracelets dorés — 149 DH",ids:["AU-012","AU-013"],price:149},
+ {id:"sets-13-14",title:"2 bracelets dorés — 149 DH",ids:["AU-013","AU-014"],price:149},
+ {id:"sets-12-14",title:"2 bracelets dorés — 149 DH",ids:["AU-012","AU-014"],price:149},
+ {id:"sets-07-12",title:"2 bracelets dorés — 149 DH",ids:["AU-007","AU-012"],price:149},
+ {id:"sets-07-13",title:"2 bracelets dorés — 149 DH",ids:["AU-007","AU-013"],price:149},
+ {id:"sets-07-14",title:"2 bracelets dorés — 149 DH",ids:["AU-007","AU-014"],price:149},
 ] as const;
 // Cover merchandise, packaging, a gift and a returns allowance. Advertising
 // varies by order; these are offers, not a guarantee of profit after ad spend.

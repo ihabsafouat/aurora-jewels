@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Aurora — Jewelry for your own kind of light",
-  description: "Thoughtfully crafted jewelry, made slowly in Morocco and worn everywhere.",
+  description: "Gold-tone stainless steel jewelry that doesn’t tarnish. Delivery across Morocco, cash on delivery.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",

@@ -16,8 +16,9 @@ Always apply skill `moroccan-pricing`. Send any offer that costs money (free gif
 
 ## Current decisions (Dec 2026)
 - Old stock clearance prices: see `planning/clearance-2026-12.md`. Clearance is sold organically, never with ads.
-- Remove the 10% off above 1,000 MAD — almost nobody spends that, so it adds nothing. Replace it with
-  "free delivery from 199 MAD" once the new collection is live, and a free gift above 149 MAD while gift stock lasts.
+- AOV ladder (owner-confirmed 4 Dec 2026, live on the site, all margin-safe at current prices): free gift above
+  **149 DH**, **free delivery from 500 DH**, **10% off above 1,000 DH**. Keep all three — do not remove the 1,000 DH
+  coupon. Revisit the 500/1,000 thresholds once the new collection shifts the typical basket.
 - New collection price ladder: 99 (single hero piece) / 149 (duo or set) / 199 (parure or watch set) / 249 (gift box).
 
 ## Skills to load (aurora-team/skills/)

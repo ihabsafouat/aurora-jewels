@@ -7,9 +7,11 @@ description: Pricing rules for Aurora's price-sensitive Moroccan customers - pri
 
 ## Unit economics (check every price)
 ```
-max_ad_cost_per_delivered_order = price − product_cost − 8 (packaging) − 10 (failed-delivery allowance)
+max_ad_cost_per_delivered_order = price − product_cost − 8 (packaging) − R (opened-return allowance)
                                    − delivery_fee  (only if Aurora pays delivery / "livraison gratuite")
 ```
+R: a refused parcel costs 0 DH if the customer declines it unopened, and 10 DH only if opened and returned.
+Organic clearance to a warm audience: R ≈ 0 (real cost per piece ≈ cost + 8). Cold ad traffic: budget R ≈ 10.
 | Price | Cost | Max ad cost/order | With 35 DH ad cost |
 |---|---|---|---|
 | 44 | 15 | 11 | −24 (loses money) |
