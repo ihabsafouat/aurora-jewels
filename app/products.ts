@@ -75,10 +75,10 @@ export function loadProductCatalogue():Product[]{
   catalogue=catalogue.map(product=>product.id==="AU-002"?{...product,image:watchPhotos[0],gallery:watchPhotos.slice(1)}:product);
   localStorage.setItem("aurora-products-v2",JSON.stringify(catalogue));localStorage.setItem("aurora-watch-real-photos-v1","1");
  }
- if(!localStorage.getItem("aurora-owner-cost-stock-20261127-v2")){
+ if(!localStorage.getItem("aurora-ocs-applied-v3")){
   catalogue=[...catalogue,...seedProducts.filter(product=>product.id==="AU-017"&&!catalogue.some(existing=>existing.id===product.id))];
   catalogue=catalogue.map(applyConfirmedCostStock);
-  localStorage.setItem("aurora-products-v2",JSON.stringify(catalogue));localStorage.setItem("aurora-owner-cost-stock-20261127-v2","1");
+  localStorage.setItem("aurora-products-v2",JSON.stringify(catalogue));localStorage.setItem("aurora-ocs-applied-v3","1");
  }
  if(!localStorage.getItem("aurora-free-delivery-prices-20261127-v1")){
   catalogue=catalogue.map(product=>{const recommendation=seedProducts.find(seed=>seed.id===product.id);return recommendation?{...product,price:recommendation.price,discountPercent:0}:product;});
