@@ -23,6 +23,10 @@ Organic clearance to a warm audience: R ≈ 0 (real cost per piece ≈ cost + 8)
 
 Verdicts: max ad cost < 35 → organic only or bundle-only. 35–60 → advertise carefully. > 60 → good ad product.
 
+**TVA on ads:** "ad cost" above is out-of-pocket. Meta adds 20% TVA (since Oct 2026), so Meta-delivered
+spend per order must stay ≤ max_ad_cost ÷ 1.20 (e.g. a 56 DH ceiling = ~47 DH of Meta spend). Non-recoverable
+unless VAT-registered. This pushes the "advertisable" line up — a 99 DH piece is tighter than it looks.
+
 ## Price targets
 - Product cost ≤ 25–30% of price (aim ×3.5–4 markup on landed cost).
 - Price ladder: 49 / 99 / 149 / 199 / 249 DH. Always end in 9. Write "DH".

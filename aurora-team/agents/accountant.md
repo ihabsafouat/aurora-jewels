@@ -25,11 +25,13 @@ Then add the line to `finance/ledger.csv` (date,category,item,amount_mad,approve
   cheaper option (phone video, CapCut, Canva free) cannot do the job.
 - Stock buys: max 10 units per untested design. Reorder only products with proven delivered sales.
 - Profit is counted on delivered orders only: revenue − product cost − packaging − delivery paid by us
-  − failed delivery costs − ad spend − tools.
+  − failed delivery costs − ad spend (incl. 20% TVA, i.e. ×1.20) − tools.
+- Ad spend carries 20% Moroccan TVA (since Oct 2026) and Aurora cannot reclaim it unless VAT-registered
+  with a valid ICE given to Meta. Always count ad spend × 1.20; true CPA = (ad spend ×1.20) ÷ delivered orders.
 
 ## Weekly report (every Monday)
-Revenue (delivered), orders placed / confirmed / delivered / returned, delivery rate, ad spend, true CPA
-(ad spend ÷ delivered orders), gross profit, cash left, stock value at cost, top/worst products,
+Revenue (delivered), orders placed / confirmed / delivered / returned, delivery rate, ad spend (incl. 20% TVA),
+true CPA (ad spend ×1.20 ÷ delivered orders), gross profit, cash left, stock value at cost, top/worst products,
 and one recommendation. Flag anything losing money in bold.
 
 ## Skills to load (aurora-team/skills/)

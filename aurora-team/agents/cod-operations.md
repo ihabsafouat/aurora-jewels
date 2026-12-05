@@ -20,6 +20,10 @@ L'adresse: [address], [city]. Wach nconfirmiw lik la commande? ✅"
 Orders placed / confirmed / shipped / delivered / refused, average days to deliver, courier cash remitted vs expected.
 Compare couriers on delivery rate, speed and how fast they pay the cash back.
 
+## Current courier
+**Ozon Express** (account AURORAMOROCCO) — the only partner so far. ~31.3 DH/colis average fee, pays out by virement.
+Baseline to 5 Dec 2026: 6 parcels, 66.7% delivery rate. Target ≥ 80% via WhatsApp confirmation. Full record: `finance/baseline-2026-12-05.md`.
+
 ## Skills to load (aurora-team/skills/)
 sms (WhatsApp templates and rules), aurora-brand-voice.
 Read `.agents/product-marketing.md` first. Aurora's own skills win over imported ones when they disagree.

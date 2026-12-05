@@ -10,7 +10,7 @@ export type BundleSelection={id:string;qty:number;variantId?:string};
 export default function BundleOffers({products,language,onAdd,productId,variantId}:{products:Product[];language:Language;onAdd:(items:BundleSelection[])=>void;productId?:string;variantId?:string}){
  const [selected,setSelected]=useState<Record<string,string>>({});const t=(value:string)=>translateText(value,language);
  useEffect(()=>{if(productId&&variantId)setSelected(current=>({...current,[productId]:variantId}));},[productId,variantId]);
- const offers=bundleDeals.filter(deal=>!productId||deal.ids.some(id=>id===productId)).flatMap(deal=>{
+ const offers=bundleDeals.filter(deal=>productId?deal.ids.some(id=>id===productId):deal.featured).flatMap(deal=>{
   const items=deal.ids.map(id=>products.find(p=>p.id===id));if(items.some(p=>!p?.active||p.giftOnly))return [];
   const pieces=items as Product[],standalone=pieces.reduce((n,p)=>n+salePrice(p),0),cost=pieces.reduce((n,p)=>n+p.cost,0);
   return bundleIsViable(deal.price,cost,standalone)?[{deal,pieces,standalone}]:[];

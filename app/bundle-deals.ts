@@ -1,17 +1,46 @@
-// Clearance bundle: any 2 of the gold-tone bracelets/sets (AU-007/012/013/014,
-// all 89 DH) together for 149 DH. All pairs enumerated so the discount applies
-// automatically whichever two the customer picks.
-export const bundleDeals=[
+// Aurora bundle offers. Each "deal" is a set of product ids sold together at `price`.
+// Pairs are enumerated so the saving applies automatically whichever pieces the customer
+// picks (bundleSavings, in the cart). `featured` deals show on the home page; product
+// pages show every deal that contains the current product.
+export type BundleDeal={id:string;title:string;ids:string[];price:number;featured?:boolean};
+export const bundleDeals:BundleDeal[]=[
+ // Gold-tone bracelet / bangle duos — any 2 of the 89 DH pieces for 149 DH (ad-grade margin).
  {id:"sets-12-13",title:"2 bracelets dorés — 149 DH",ids:["AU-012","AU-013"],price:149},
- {id:"sets-13-14",title:"2 bracelets dorés — 149 DH",ids:["AU-013","AU-014"],price:149},
+ {id:"sets-13-14",title:"2 bracelets dorés — 149 DH",ids:["AU-013","AU-014"],price:149,featured:true},
  {id:"sets-12-14",title:"2 bracelets dorés — 149 DH",ids:["AU-012","AU-014"],price:149},
  {id:"sets-07-12",title:"2 bracelets dorés — 149 DH",ids:["AU-007","AU-012"],price:149},
  {id:"sets-07-13",title:"2 bracelets dorés — 149 DH",ids:["AU-007","AU-013"],price:149},
  {id:"sets-07-14",title:"2 bracelets dorés — 149 DH",ids:["AU-007","AU-014"],price:149},
-] as const;
-// Cover merchandise, packaging, a gift and a returns allowance. Advertising
-// varies by order; these are offers, not a guarantee of profit after ad spend.
-export function bundleIsViable(price:number,wholesale:number,separate:number){return price<separate&&price-wholesale-8-10-5>=20;}
+ // Tulipe bracelet + Swan necklace parure.
+ {id:"tulipe-swan",title:"Tulipe + Swan — 69 DH",ids:["AU-016","AU-015"],price:69,featured:true},
+ // Hand-chain looks (hand chain + a complementary piece to stack).
+ {id:"main-tulipe",title:"Main dorée + Tulipe — 69 DH",ids:["AU-009","AU-016"],price:69},
+ {id:"main-swan",title:"Main dorée + Swan — 69 DH",ids:["AU-009","AU-015"],price:69},
+ // Two hand-chain styles — mix the Golden and the Ribbon (bow).
+ {id:"main-duo",title:"Duo bracelets main — 69 DH",ids:["AU-009","AU-018"],price:69,featured:true},
+ {id:"bow-tulipe",title:"Ruban + Tulipe — 69 DH",ids:["AU-018","AU-016"],price:69},
+ {id:"bow-swan",title:"Ruban + Swan — 69 DH",ids:["AU-018","AU-015"],price:69},
+ // Two pairs of earrings for 69 DH — any 2 of the 39–45 DH pairs.
+ {id:"ear-03-05",title:"2 paires de boucles — 69 DH",ids:["AU-003","AU-005"],price:69},
+ {id:"ear-03-06",title:"2 paires de boucles — 69 DH",ids:["AU-003","AU-006"],price:69},
+ {id:"ear-03-08",title:"2 paires de boucles — 69 DH",ids:["AU-003","AU-008"],price:69},
+ {id:"ear-05-06",title:"2 paires de boucles — 69 DH",ids:["AU-005","AU-006"],price:69},
+ {id:"ear-05-08",title:"2 paires de boucles — 69 DH",ids:["AU-005","AU-008"],price:69,featured:true},
+ {id:"ear-06-08",title:"2 paires de boucles — 69 DH",ids:["AU-006","AU-008"],price:69},
+ // Watch sets — one watch in stock, so whichever add-on the customer picks triggers the set.
+ {id:"watch-07",title:"Montre + parure dorée — 199 DH",ids:["AU-002","AU-007"],price:199},
+ {id:"watch-12",title:"Montre + parure dorée — 199 DH",ids:["AU-002","AU-012"],price:199},
+ {id:"watch-13",title:"Montre + parure dorée — 199 DH",ids:["AU-002","AU-013"],price:199,featured:true},
+ {id:"watch-14",title:"Montre + parure dorée — 199 DH",ids:["AU-002","AU-014"],price:199},
+ {id:"watch-tulipe",title:"Montre + bijou offert — 169 DH",ids:["AU-002","AU-016"],price:169},
+ {id:"watch-swan",title:"Montre + bijou offert — 169 DH",ids:["AU-002","AU-015"],price:169},
+ {id:"watch-main",title:"Montre + bijou offert — 169 DH",ids:["AU-002","AU-009"],price:169},
+ {id:"watch-bow",title:"Montre + bijou offert — 169 DH",ids:["AU-002","AU-018"],price:169},
+];
+// Clearance / warm-sold duos: cover packaging (8) + misc (5) and keep at least 15 DH net.
+// Opened-return allowance is ~0 for warm/organic clearance; the ad-grade bundles (the 149/199
+// watch & bangle sets) carry far larger margins that absorb ad cost incl. 20% TVA.
+export function bundleIsViable(price:number,wholesale:number,separate:number){return price<separate&&price-wholesale-8-5>=15;}
 export type BundleLine={id:string;qty:number;price:number;cost:number};
 // Select the largest genuine saving without reusing the same physical units.
 export function bundleSavings(lines:BundleLine[]){

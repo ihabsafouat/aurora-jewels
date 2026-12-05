@@ -43,7 +43,10 @@ Business context for all of them: `.agents/product-marketing.md` and `.agents/br
   Sourced, **not made in Morocco**: never claim handmade or made-in-Morocco. New pieces are also stainless steel.
 - **Monthly budget: 200 DH** (packaging + a little content; not an ad budget). Growth is organic for now; restock is
   funded by clearance cash. Caps in `finance/budget.md`, ledger in `finance/ledger.csv`.
-- Packaging per order: 8 DH. Courier: Casablanca 20, other major cities 35, rural 45 DH.
+- Courier: **Ozon Express** (account AURORAMOROCCO), ~31.3 DH/colis average, pays out by virement.
+- Packaging per order: 8 DH. Delivery fees to customer: Casablanca 20, other major cities 35, rural 45 DH.
+- Baseline (to 5 Dec 2026): 6 parcels ever, 66.7% delivery rate, 293 DH net revenue — full record in `finance/baseline-2026-12-05.md`.
+  The bottleneck this proves is **demand/volume, not the niche**: the plan is to drive orders, not switch products.
 - Refused parcel: 0 DH if declined unopened, 10 DH only if opened and returned (rare for organic clearance).
 - Break-even ad cost per delivered order = price − product cost − 8 − (opened-return allowance) (− delivery if free).
   Thin items can't carry ads, so **items under ~99 DH are never advertised alone** (bundle them or sell organically).

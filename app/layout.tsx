@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import MetaPixel from "./MetaPixel";
 
 export const metadata: Metadata = {
   title: "Aurora — Jewelry for your own kind of light",
@@ -17,7 +18,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ar-MA" dir="rtl">
-      <body className="antialiased">{children}</body>
+      <body className="antialiased"><MetaPixel />{children}</body>
     </html>
   );
 }

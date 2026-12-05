@@ -20,6 +20,7 @@ export const confirmedCostStock:Record<string,{cost:number;stock:number;price:nu
  "AU-015":{cost:15,stock:2,price:39},
  "AU-016":{cost:15,stock:4,price:39},
  "AU-017":{cost:75,stock:1,price:139},
+ "AU-018":{cost:15,stock:2,price:39},
 };
 export function applyConfirmedCostStock(product:Product):Product{
  const values=confirmedCostStock[product.id];if(!values)return product;

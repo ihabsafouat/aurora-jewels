@@ -9,6 +9,14 @@ description: Playbook for Facebook/Instagram ads for a cash-on-delivery jewelry 
 Business Manager, verified domain, Pixel + Conversions API, Purchase event with value in MAD.
 Pay with a card that works for Meta; note FX fees in the ledger.
 
+## TVA — 20% on every dirham of ad spend (Morocco, since 1 Oct 2026)
+Meta adds 20% Moroccan VAT on top of ad spend. A 100 DH daily budget costs **120 DH** out of pocket.
+Unless Aurora is VAT-registered (assujettie) and gives Meta a valid ICE — then it is reverse-charged and
+deductible — treat the 20% as a real, non-recoverable cost (auto-entrepreneurs under CPU cannot reclaim it).
+- **Out-of-pocket spend = Meta spend × 1.20.** Set budgets knowing the bill is 20% higher.
+- **True CPA = (Meta spend × 1.20) ÷ delivered orders.** Every break-even and kill/scale number below uses this gross figure.
+- Max Meta spend tolerable per delivered order = (break-even max ad cost) ÷ 1.20.
+
 ## Test structure (first campaign)
 - Objective: Sales, optimise for Purchase (if the Pixel has < ~20 purchases/week, Add to Cart is acceptable
   for the first week, then switch).
@@ -25,7 +33,7 @@ COD website conversion is often 0.5–2.5%. Good jewelry creatives reach link CT
 ## Stop and scale rules
 - Ad with link CTR < 0.8% after ~1,500 impressions → kill the creative.
 - Ad set spends 1.5× break-even CPA with 0 orders → kill.
-- True CPA (spend ÷ delivered orders) > break-even for 3 days → kill or fix offer.
+- True CPA (gross spend ×1.20 ÷ delivered orders) > break-even for 3 days → kill or fix offer.
 - True CPA ≤ 60% of break-even for 3+ days with ≥ 5 delivered orders → raise budget 20–30% every 2–3 days.
 - Refresh creatives when frequency > 2.5 or CTR drops 30% from its best.
 - Confirmation rate < 70% or delivery rate < 75% → fix operations before spending more.
@@ -33,3 +41,4 @@ COD website conversion is often 0.5–2.5%. Good jewelry creatives reach link CT
 ## Measuring
 Meta purchases ≠ sales. Join Meta data with the order list; judge on delivered orders. Use UTM tags
 (utm_source=meta&utm_campaign=…&utm_content=<creative file name>).
+Ads Manager shows spend **before** TVA — add 20% before comparing to break-even or reporting true CPA.
